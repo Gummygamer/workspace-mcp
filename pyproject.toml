@@ -1,0 +1,21 @@
+[project]
+name = "workspace-mcp"
+version = "0.1.0"
+description = "Personal MCP server that indexes and exposes local workspace files and tools"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+workspace-mcp = "workspace_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/workspace_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

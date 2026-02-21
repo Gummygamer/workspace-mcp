@@ -1,0 +1,24 @@
+# Workspace MCP Server Configuration
+# Copy this file to config.toml and adjust paths to match your system.
+
+[notes]
+# Directory containing your markdown notes (searched recursively)
+directory = "~/notes"
+
+[repos]
+# List of directories to scan for git repositories
+directories = ["~/projects", "~/work"]
+
+[database]
+# Path to the SQLite database file
+path = "~/workspace.db"
+
+[scratch]
+# Path to the quick-capture scratch pad file
+path = "~/workspace-scratch.md"
+
+[security]
+# Directories the file browser is allowed to access
+allowed_roots = ["~"]
+# Maximum file size (in bytes) that read_file will return (default: 1MB)
+max_file_read_bytes = 1048576
